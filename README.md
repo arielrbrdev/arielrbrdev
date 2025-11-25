@@ -27,3 +27,12 @@ Sou um profissional apaixonado por **Cibersegurança**, focado em testes de pene
 |Sistemas Operacionais| Kali LInux, Ubuntu, Mint, Windows Server
 
 |Pentesting e Red Team| Nmap, Metasploit, Burp Suite, Wireshark, Hydra.|
+
+## 🤝 Conecte-se Comigo
+
+💬 Ficarei feliz em trocar ideias sobre segurança. Sinta-se à vontade para entrar em contato!
+
+| Plataforma | Link |
+| :--- | :--- |
+| **LinkedIn** | https://www.linkedin.com/in/ariel-victor-ribeiro-rodrigues-a74885357/ |
+| **E-mail** | (ariel.ribeiro@ufam.edu.br) |
